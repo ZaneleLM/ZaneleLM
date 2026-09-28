@@ -16,7 +16,11 @@ I'm passionate about cybersecurity and love tackling complex challenges through 
 - **[Threat Hunt (Tor Browser Usage)](https://github.com/ZaneleLM/threat-hunting-scenario-tor)**
 - **[Threat Hunt (Data Exfiltration)](https://github.com/ZaneleLM/Threat-Hunting-Incident-Data-Exfiltration)**
 
+## 🚨 Cloud Security Projects
 
+## ⚠️ AI Security Projects
+
+## 🚨 DevSecOps Projects
 
 <h2>📜 Certifications:</h2>
 

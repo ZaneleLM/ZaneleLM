@@ -18,6 +18,8 @@ I'm passionate about cybersecurity and love tackling complex challenges through 
 
 ## 🚨 Cloud Security Projects
 
+- **[Automated Detection Alerting in Azure (Public data exposure in Azure)](https://github.com/ZaneleLM/Hunting-Public-Data-Exposure-in-Azure-Storage-Automated-Detection-Alerting-with-Python/blob/main/README.md)**
+
 ## ⚠️ AI Security Projects
 
 ## 🚨 DevSecOps Projects

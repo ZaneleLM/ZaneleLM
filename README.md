@@ -16,13 +16,13 @@ I'm passionate about cybersecurity and love tackling complex challenges through 
 - **[Threat Hunt (Tor Browser Usage)](https://github.com/ZaneleLM/threat-hunting-scenario-tor)**
 - **[Threat Hunt (Data Exfiltration)](https://github.com/ZaneleLM/Threat-Hunting-Incident-Data-Exfiltration)**
 
-## 🚨 Cloud Security Projects
+## 🚨 Cloud Security 
 
 - **[Automated Detection Alerting in Azure (Public data exposure in Azure)](https://github.com/ZaneleLM/Hunting-Public-Data-Exposure-in-Azure-Storage-Automated-Detection-Alerting-with-Python/blob/main/README.md)**
+- **[Cloud Misconfiguration Automated Detection & Response in Azure)](https://github.com/ZaneleLM/Cloud-Misconfiguration-Detection-and-Auto-Remediation-in-Azure/edit/main/README.md)**
+## ⚠️ AI Security 
 
-## ⚠️ AI Security Projects
-
-## 🚨 DevSecOps Projects
+## 🚨 DevSecOps 
 
 <h2>📜 Certifications:</h2>
 
